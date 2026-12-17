@@ -62,7 +62,7 @@ const AGE_MIN_SLOTS = 800;
 const AGE_MAX_SLOTS = 20_000;
 
 // Sizing and exits.
-const STAKE_SOL = 0.4;
+const STAKE_SOL = 0.3; // grade-local: 0.3 SOL beat a 0.4 SOL stake on dev
 const MIN_BUY_SOL = 0.01;
 const BUY_SLIPPAGE_BPS = 1500;
 const TAKE_PROFIT = 0.8;
